@@ -1,4 +1,4 @@
-
+<img src="./g.gif" width="100%" />
 
 <h3 align="left">Languages & Tools 🛠️</h3>
 <p align="left">
